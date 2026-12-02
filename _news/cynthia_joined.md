@@ -12,7 +12,7 @@ images:
   slider: true
 ---
 
-Cynthia Khanyisile Msibi, a third-year Biomedical Engineering student at <a href="https://www.kocaeli.edu.tr/">Kocaeli University</a>’s Faculty of Technology in Turkey, joined our research group at the University of Rijeka, Faculty of Engineering, as a visiting student intern. Welcome Cynthia!
+Cynthia Khanyisile Msibi, a third-year Biomedical Engineering student at <a href="https://www.turkiye.gov.tr/kocaeli-universitesi">Kocaeli University</a>’s Faculty of Technology in Turkey, joined our research group at the University of Rijeka, Faculty of Engineering, as a visiting student intern. Welcome Cynthia!
 
 During her internship, Cynthia will work under the supervision of Dr. Kamenar on topics related to soft robotics, wearable rehabilitation systems, and EMG-based feedback for robotic rehabilitation. Her activities will contribute to the projects <a href="https://ekamenar.github.io/projects/HRZZ_2024_ASoRo/">Advanced soft robots: data-driven development, modeling and control</a> and <a href="https://ekamenar.github.io/projects/UNIRI_2025_EMG/">Koopman-driven real-time sEMG signal decomposition for robotic rehabilitation</a>.
 

@@ -8,7 +8,7 @@ category: Alumni
 related_publications: false
 ---
 
-Cynthia Khanyisile Msibi is a third-year Biomedical Engineering student at <a href="https://www.kocaeli.edu.tr/">Kocaeli University</a>’s Faculty of Technology in Turkey. Her interests include biomedical engineering, rehabilitation technologies, mechanical design, and soft robotics.
+Cynthia Khanyisile Msibi is a third-year Biomedical Engineering student at <a href="https://www.turkiye.gov.tr/kocaeli-universitesi">Kocaeli University</a>’s Faculty of Technology in Turkey. Her interests include biomedical engineering, rehabilitation technologies, mechanical design, and soft robotics.
 
 She is a member of the mechanical unit of the <a href="https://www.instagram.com/kouhyperush/">KOU HypeRush Car Levitation Team</a>, where she focuses primarily on the design and production of the levitation rail system. In parallel, she is developing a wearable arm rehabilitation system, further strengthening her interest in assistive and rehabilitation technologies.
 

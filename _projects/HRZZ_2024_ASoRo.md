@@ -40,6 +40,7 @@ Papers
 
 Conferences
 
+- <em>Bridging Rehabilitation Requirements and Soft Robotics: Concept and Design of a Pneumatic Assistive Device</em> {%cite kamenar2026bridging%}
 - <em>Journal-First: Koopman-Driven Grip Force Prediction Through EMG Sensing</em> {%cite Bazina2026RTASJournalFirst%}
 - <em>From Koopman Soft Robot Control to EMG-Informed Rehabilitation Devices</em> {%cite Kamenar2026RoboSoftInvited%}
 
