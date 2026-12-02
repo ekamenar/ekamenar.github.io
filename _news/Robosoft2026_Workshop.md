@@ -23,5 +23,6 @@ I look forward to contributing to the discussion on data-driven modeling and con
 The **call for posters is now open**. We warmly encourage students and researchers to submit their work and participate in what promises to be an exciting and forward-looking workshop.
 
 For more information, see:
+
 - <a href="https://sites.google.com/bu.edu/robosoft2026roleforcontrol/speakers?authuser=0" target="_blank">Workshop Speakers</a>
 - <a href="https://sites.google.com/bu.edu/robosoft2026roleforcontrol/call-for-posters?authuser=0" target="_blank">Call for Posters</a>

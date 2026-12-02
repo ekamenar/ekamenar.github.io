@@ -13,7 +13,7 @@ images:
 
 **Tomislav Bazina**, **Marko Kozlov** and I attended the [Croatian Robotics Conference (CRC 2026)](https://dof-crc.hr/) in **Dugo Selo** on October 29–30. **Marko Kozlov** presented his work on Koopman-based control, and I took part in Friday's panel on career paths after a PhD.
 
-I joined **Denis Štogl** (b»robotized) and **Tamara Hadjina** (KONČAR – Digital) for the panel [*After the PhD? International Experiences and Career Paths After the Doctorate*](https://dof-crc.hr/sessionSpeaker?session=5). The panel brought together perspectives from academia, entrepreneurship, and industrial research and development. We spoke about the decisions that shaped our careers and the opportunities that came from working abroad. For me, one such opportunity was my Fulbright research stay at the University of California, Santa Barbara.
+I joined **Denis Štogl** (b»robotized) and **Tamara Hadjina** (KONČAR – Digital) for the panel [_After the PhD? International Experiences and Career Paths After the Doctorate_](https://dof-crc.hr/sessionSpeaker?session=5). The panel brought together perspectives from academia, entrepreneurship, and industrial research and development. We spoke about the decisions that shaped our careers and the opportunities that came from working abroad. For me, one such opportunity was my Fulbright research stay at the University of California, Santa Barbara.
 
 Marko's research looks at how an **unmanned surface vessel** can follow a planned course through tight turns. He applies a **Koopman operator model** learned from vessel motion and propulsion data to predict how the vessel will respond to changes in thrust. A controller uses those predictions to choose the left and right thruster commands.
 

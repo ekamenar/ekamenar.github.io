@@ -25,5 +25,6 @@ More broadly, RoboSoft 2026 once again highlighted the diversity and momentum of
 {% include figure.liquid loading="eager" path="assets/img/news/robosoft2026intro.png" class="img-fluid rounded z-depth-1" caption="Invited talk at the RoboSoft 2026 workshop on the role of control in soft robot autonomy." %}
 
 For more information, see:
+
 - <a href="https://sites.google.com/bu.edu/robosoft2026roleforcontrol/home" target="_blank">Workshop Page</a>
 - <a href="https://www.robosoft2026.org/" target="_blank">Conference Page</a>

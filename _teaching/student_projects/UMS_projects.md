@@ -33,6 +33,7 @@ ROS 2; ReactorX-200; pick-and-place
 </div>
 
 <br><br>
+
 <hr style="margin: 2rem 0;">
 <br>
 
@@ -60,6 +61,7 @@ ROS 2; Create 3; LiDAR navigation
 **Watch on YouTube:** https://www.youtube.com/watch?v=5dwuDrBsR5k
 
 <br><br>
+
 <hr style="margin: 2rem 0;">
 <br>
 

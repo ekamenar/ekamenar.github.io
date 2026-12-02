@@ -3,7 +3,7 @@
     {% assign news = site.news | reverse %}
 
     {% if include.tag %}
-      {% assign news = news | where_exp: "item", "item.tags contains include.tag" %}
+      {% assign news = news | where_exp: 'item', 'item.tags contains include.tag' %}
     {% endif %}
 
     {% assign news_size = news | size %}

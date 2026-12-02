@@ -12,7 +12,7 @@ images:
   slider: false
 ---
 
-The **Call for Papers** for *MIPRO Robotics 2026* is now open!
+The **Call for Papers** for _MIPRO Robotics 2026_ is now open!
 
 ---
 
